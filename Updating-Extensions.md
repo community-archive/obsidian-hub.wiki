@@ -1,5 +1,7 @@
 The script `update-releases.py` reads current data from the Obsidian Releases repo, and generates outputs for any newly-added plugins or themes.
 
+## Running the script
+
 To run it:
 
 ```bash
@@ -25,3 +27,8 @@ optional arguments:
   --plugins      Only process plugins (authors won't be updated)
 ```
 
+## Troubleshooting
+
+### 404s
+
+On a sample of 1 run, if you get a 404, wait about 10 minutes and run the script again, and it will probably work.
