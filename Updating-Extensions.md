@@ -27,6 +27,67 @@ optional arguments:
   --plugins      Only process plugins (authors won't be updated)
 ```
 
+## Example Output
+
+```
+python3 ./update-releases.py --all
+-----
+Processing plugins....
+
+ |████████████████████████████████████████████████████████████████████████████████████████████████████| 100.0% 
+372 files exist but no changes were detected.
+1 files exist, but file contents and filled out template don't match.
+        - obsidian-tasks-plugin
+6 files were newly created.
+        - obsidian-webhooks
+        - obsidian-tweet-to-markdown
+        - obsidian-habitica-integration
+        - obsidian-oura-plugin
+        - obsidian-metacopy
+        - obsidian-image-caption
+Finding uncategorized plugins....
+
+Overwriting Uncategorized plugins
+-----
+Processing themes....
+
+ |████████████████████████████████████████████████████████████████████████████████████████████████████| 100.0% 
+95 files exist but no changes were detected.
+2 files exist, but file contents and filled out template don't match.
+        - ITS Theme
+        - Sanctum
+3 files were newly created.
+        - Purple Aurora
+        - Primary
+        - Terminal
+-----
+Processing authors....
+
+ |████████████████████████████████████████████████████████████████████████████████████████████████████| 100.0% 
+
+Creating author notes....
+
+275 files exist but no changes were detected.
+9 files exist, but file contents and filled out template don't match.
+        - SlRvb
+        - chetachiezikeuzor
+        - eleanorkonik
+        - ryanjamurphy
+        - chhoumann
+        - trashhalo
+        - OfficerHalf
+        - SkepticMystic
+        - bicarlsen
+7 files were newly created.
+        - AndreasStandar
+        - ceciliamay
+        - zcysxy
+        - kbravh
+        - SuperChamp234
+        - kinabalu
+        - Mara-Li
+```
+
 ## Troubleshooting
 
 ### 404s
