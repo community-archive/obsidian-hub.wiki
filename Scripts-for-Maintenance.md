@@ -1,1 +1,2 @@
 - Scripts location: [.github/scripts](https://github.com/obsidian-community/obsidian-hub/tree/main/.github/scripts)
+- For `update-releases.py`, see [[Updating Extensions]]
