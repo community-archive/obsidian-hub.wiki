@@ -1,6 +1,6 @@
 ## Where is the .obsidian directory?
 
-The `.obsidian` folder is ignored by git, so anyone loading this repo in to Obsidian in order to modify content needs to set up the Obsidian settings themselves.
+The `.obsidian` folder is ignored by git, so anyone loading this repo in to Obsidian, in order to modify content, needs to set up the Obsidian settings themselves.
 
 ## Obsidian Settings for Editing Content
 
