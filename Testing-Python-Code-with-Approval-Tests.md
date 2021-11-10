@@ -40,7 +40,7 @@ The simplest use of Approval Tests is to call a `verify()` method, that:
      - received on the left
      - approved on the right
 
-### Dealing with test failures
+## Dealing with test failures
 
 The diff tool allows you to easily inspect the changes between received and approved.
 
@@ -48,6 +48,18 @@ You can then either:
 
 1. Fix the code, if the differences show an unwanted change
 2. Use the diff tool to copy the changes over from received to approved, if the changes are intentional.
+
+### Scenario: First run of a new test
+
+
+### Scenario: Reviewing the output to spot the changes
+
+
+### Scenario: Unwanted/unexpected difference
+
+
+### Scenario: You changed the code and want to update the approved files
+
 
 ### Diff Tools (a.k.a. "Reporters")
 
