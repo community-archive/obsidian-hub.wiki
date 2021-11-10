@@ -27,6 +27,8 @@ There are Approval Tests library implementations in many different languages: [a
 
 ## How Approval Tests work
 
+### Approval Tests Process
+
 The simplest use of Approval Tests is to call a `verify()` method, that:
 
 1. writes out the text or object it is given to some output file (called "received")
@@ -38,10 +40,6 @@ The simplest use of Approval Tests is to call a `verify()` method, that:
      - received on the left
      - approved on the right
 
-## Diff Tools (a.k.a. "Reporters")
-
-**Note**: to be used effectively, Approval Tests require you to have a diff tool installed.
-
 ### Dealing with test failures
 
 The diff tool allows you to easily inspect the changes between received and approved.
@@ -50,6 +48,16 @@ You can then either:
 
 1. Fix the code, if the differences show an unwanted change
 2. Use the diff tool to copy the changes over from received to approved, if the changes are intentional.
+
+### Diff Tools (a.k.a. "Reporters")
+
+**Note**: to be used effectively, Approval Tests require you to have a diff tool installed.
+
+For the Python library, the supported tool names are listed in:
+
+- https://github.com/approvals/ApprovalTests.Python/blob/master/approvaltests/reporters/reporters.json
+
+But note that this links to the latest file, and we may be using a pinned version: see requirements.txt.
 
 ## Reference material
 
