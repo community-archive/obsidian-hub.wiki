@@ -2,7 +2,11 @@
 
 _NOTE: This refers to code in [Issue #88](https://github.com/obsidian-community/obsidian-hub/pull/88) that has not yet been merged._
 
-## "Approval Tests" in general
+## TL;DR
+
+TODO Add a TL;DR as a quick-start...
+
+## Approval Tests in general
 
 The traditional approach for writing automated tests for code is to call a function that tests that the result of an operation matches the expectation.
 
@@ -51,15 +55,21 @@ You can then either:
 
 ### Scenario: First run of a new test
 
+### Scenario: Test passes
+
+No diff tool is launched, as no action is required.
 
 ### Scenario: Reviewing the output to spot the changes
 
+TODO Add screenshot and description
 
 ### Scenario: Unwanted/unexpected difference
 
+TODO Add screenshot and description
 
 ### Scenario: You changed the code and want to update the approved files
 
+TODO Add screenshot and description
 
 ### Diff Tools (a.k.a. "Reporters")
 
