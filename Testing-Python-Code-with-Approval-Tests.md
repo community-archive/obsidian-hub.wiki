@@ -1,7 +1,5 @@
 # About the Python tests in [.github/scripts](https://github.com/obsidian-community/obsidian-hub/tree/main/.github/scripts)
 
-_NOTE: This refers to code in [Issue #88](https://github.com/obsidian-community/obsidian-hub/pull/88) that has not yet been merged._
-
 ## TL;DR
 
 TODO Add a TL;DR as a quick-start...
