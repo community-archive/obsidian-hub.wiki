@@ -15,3 +15,7 @@ However, there are some types of edit that require additional settings for those
 Rather than documenting all of these required settings, argentum has kindly provided a Zipped copy of the `.obsidian` directory from a properly-configured hub vault.
 
 Download settings: [obsidian.zip](attachments/obsidian.zip)
+
+History:
+
+- 2021-11-11: Zoottelkeeper removed from obsidian.zip
