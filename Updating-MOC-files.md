@@ -9,4 +9,4 @@ cd obsidian-hub/.github/scripts
 ./update-mocs.py
 ```
 
-And then commit the changed files.
+And then review the changes and commit them.
