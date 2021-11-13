@@ -1,6 +1,6 @@
 ## Scenario
 
-I am making a serious of small changes in the vault (like adding 20 missing notes)
+I am making a series of small changes in the vault (like adding 20 missing notes).
 
 - Maybe I want to save a screenshot or two of the things I am improving as well
 - I would like to have a markdown note in the vault, so that I can keep a checklist of things to do
