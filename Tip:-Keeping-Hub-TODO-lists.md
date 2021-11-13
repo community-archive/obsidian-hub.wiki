@@ -2,7 +2,7 @@
 
 ## Target Audience
 
-This tip is really intended for anyone doing largish amounts of tidying up or handle-turning in the Hub content.
+This tip is really intended for anyone doing largish amounts of tidying up or handle-turning in the Hub content, which is cloned on their own machine.
 
 ## Scenario
 
