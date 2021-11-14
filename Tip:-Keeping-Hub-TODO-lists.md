@@ -34,7 +34,7 @@ In Obsidian, I can test my progress by previewing that note, and seeing which li
 
 ## Steps
 
-1. Create a directory at the top level called `DO NOT COMMIT`. The spaces matter.
+1. Create a directory at the top level called `DO NOT COMMIT`. The capitalisation and spaces matter.
 2. Any files you put in `DO NOT COMMIT` directory will be ignored by git, and by the script that creates MOC files.
 
 You can now put your own temporary notes and images in to `DO NOT COMMIT/`, confident that they will never be checked in.
