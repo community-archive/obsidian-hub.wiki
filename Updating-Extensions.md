@@ -1,6 +1,6 @@
 The script `update-releases.py` reads current data from the Obsidian Releases repo, and generates outputs for any newly-added plugins or themes.
 
-**TODO** Update for the addition of new argument `--update-download-counts`
+**TODO** Update for the addition of new argument `--update-download-counts` when [#105](https://github.com/obsidian-community/obsidian-hub/pull/105) is merged.
 
 ## Running the script
 
