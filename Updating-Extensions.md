@@ -44,7 +44,11 @@ optional arguments:
 2. Carefully review all the diffs, using a diff tool, and reinstate any lost text back in to the updated files
 3. Commit the changes, with a message making it clear that more careful review is required
 
-**Step 3**: Create the Pull Request
+**Step 3**: Update the MOC files
+
+By follow [[Updating MOC files]].
+
+**Step 4**: Create the Pull Request
 
 ## Troubleshooting
 
