@@ -33,29 +33,29 @@ optional arguments:
 
 **Suggestion:** To be kind to PR reviewers, put the different automated edits and the manual edits in to **separate commits**, all within a **single Pull Request**.
 
-### Step 1: Update the download counts in existing theme files.
+### Commit 1: Update the download counts in existing theme files.
 
 1. Run `python3 ./update-releases.py --update-download-counts`
 2. Commit the changes, with a message making it clear that all changes were made by automated script (so that only minimal review is required)
 
-### Step 2: Add new plugins, themes and authors
+### Commit 2: Add new plugins, themes and authors
 
 1. Run it once with: `python3 ./update-releases.py --all`
 2. Commit the changes, with a message making it clear that all changes were made by automated script (so that only minimal review is required)
 
 Note: there is no need to commit these as separate steps or separate PRs: they are the results of running a single process, and will typically only create a small number of files.
 
-### Step 3: Manual intervention required - with --overwrite
+### Commit 3: Manual intervention required - with --overwrite
 
 1. Run it again with: `python3 ./update-releases.py --all --overwrite`
 2. Carefully review all the diffs, using a diff tool, and reinstate any lost text back in to the updated files
 3. Commit the changes, with a message making it clear that more careful review is required
 
-### Step 4: Update the MOC files
+### Commit 4: Update the MOC files
 
 By follow [[Updating MOC files]].
 
-### Step 5: Create a single Pull Request, with all the changes
+### Create a single Pull Request, with all the changes
 
 ## Troubleshooting
 
