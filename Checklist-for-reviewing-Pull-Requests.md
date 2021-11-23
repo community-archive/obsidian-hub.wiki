@@ -2,6 +2,7 @@ An optional checklist of things that might be worth checking when reviewing pull
 
 When reviewing:
 
+- If possible, try to view the PR content in Obsidian
 - Does it add any text inside commented-out sections?
 - Does it add any text inside machine-generated content (that could be moved to a separate section)
 - Does it add any new dangling links?
