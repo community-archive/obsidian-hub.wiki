@@ -1,0 +1,13 @@
+An optional checklist of things that might be worth checking when reviewing pull requests.
+
+When reviewing:
+
+- Does it add any text inside commented-out sections?
+- Does it add any text inside machine-generated content (that could be moved to a separate section)
+- Does it add any new dangling links?
+
+After merging:
+
+- Do the MOCs need updating? See [[Updating MOC files]]
+- Does the [tree of directories in Contributing](https://github.com/obsidian-community/obsidian-hub/blob/main/CONTRIBUTING.md#structure-of-the-community-vault) need to be updated? See comments in the source of that file.
+- If a directory was renamed (rare), check to see if you need delete the previous MOC
