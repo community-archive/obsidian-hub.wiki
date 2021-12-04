@@ -11,3 +11,44 @@ Suggested standard:
     - and this will make it more likely that `^` marker will be retained
     - It's important that there are no spaces after the `^`marker, for it to work and display correctly
 
+## Agree a standard begin/end prefix for marking 'do not edit' sections
+
+We use these markers in Author pages, and they do not seem to be well-understand:
+
+```markdown
+## Author of
+
+%% Begin Hub: Released contributions %%
+
+<!--
+### Plugins
+
+- 
+-->
+
+<!--markdown
+### Themes
+
+- 
+-->
+
+%% End Hub: Released contributions %%
+```
+
+In the new MOC files, we use this:
+
+```markdown
+%% Hub MOCs: Don’t edit below  %%
+...
+%% Hub MOCs: Don’t edit above  %%
+```
+
+Example idea: standardise on:
+
+```markdown
+%% Hub Content: Don’t edit below  %%
+...
+%% Hub Content: Don’t edit above  %%
+```
+
+And then use that pair in all boundaries of machine-generated text.
