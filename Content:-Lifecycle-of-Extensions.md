@@ -10,6 +10,7 @@ Try to capture the stages that community extensions (Plugins and Themes) go thou
         - `Plugins/Unlisted Plugins` ->
         - `Plugins` ->
         - `Plugins/Archived Plugins`
+    - Note: There is currently `Plugins/Unlisted` - which doesn't generalise for themes: `Themes/Unlisted`
 - Can we decide on how to represent each of the stages in the **content** on the hub?
     - Example content:
         - This plugin is **not yet published** in the community catalogue (???)->
