@@ -206,3 +206,7 @@ For discussion:
 
 - Would need to identify a sub-dir to put the files in
 - If manually creating new author pages, would need to create the 2 extra files and put them in the right location
+
+## Odds and Ends
+
+- [ ] Rename [Author template](https://github.com/obsidian-community/obsidian-hub/blob/main/00%20-%20Contribute%20to%20the%20Obsidian%20Hub/01%20Templates/T%20-%20Author.md) to `T - Person.md` - and link to it...
