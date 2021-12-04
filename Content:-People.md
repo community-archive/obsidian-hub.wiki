@@ -27,29 +27,17 @@ It will help contributors see the intention for links and `^` too...
 
 **Change this:**
 
-
-
 ```markdown
-<!-- - GitHub: [{{title}}](https://github.com/{{title}}/) ^github-->
-<!-- - Discord: `@` ^discord-->
 <!-- - Website: <> ^website-->
 <!-- - [[Publish sites|Publish site]]: ^publish-->
 ```
 
-
-
 To this:
 
-
-
 ```markdown
-<!-- - GitHub: [{{title}}](https://github.com/{{title}}/) ^github-->
-<!-- - Discord: `@` ^discord-->
 <!-- - Website: <https://> ^website-->
 <!-- - [[Publish sites|Publish site]]: <https://> ^publish-->
 ```
-
-
 
 **Change this:**
 
