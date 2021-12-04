@@ -200,6 +200,8 @@ In `chrisgrieser.themes`:
 - [[Shimmering Focus]]
 ```
 
+The big advantage of this is that the rest of the author file, with manual edits, will not get over-written.
+
 For discussion:
 
 - Would need to identify a sub-dir to put the files in
