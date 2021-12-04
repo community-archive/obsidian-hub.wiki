@@ -111,48 +111,6 @@ To this:
 <!-- - ... -->
 ```
 
-### Agree a standard begin/end prefix for marking 'do not edit' sections
-
-We use these markers in Author pages, and they do not seem to be well-understand:
-
-```markdown
-## Author of
-
-%% Begin Hub: Released contributions %%
-
-<!--
-### Plugins
-
-- 
--->
-
-<!--markdown
-### Themes
-
-- 
--->
-
-%% End Hub: Released contributions %%
-```
-
-In the new MOC files, we use this:
-
-```markdown
-%% Hub MOCs: Don’t edit below  %%
-...
-%% Hub MOCs: Don’t edit above  %%
-```
-
-Example idea: standardise on:
-
-```markdown
-%% Hub Content: Don’t edit below  %%
-...
-%% Hub Content: Don’t edit above  %%
-```
-
-And then use that pair in all boundaries of machine-generated text.
-
 ### Create-and-include separate files for machine-generated content
 
 Make the Python script that creates Author pages put the generated text in to little files for inclusion in the main file.
