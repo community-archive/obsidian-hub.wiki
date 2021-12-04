@@ -2,6 +2,21 @@
 
 Purpose: Try to capture the stages that community extensions (Plugins and Themes) go though
 
+## Questions on the following...
+
+- Are the life-cycle stages correct?
+- Can we decide on how to represent each of the stages in the **structure** and content on the hub?
+    - Example structure:
+        - `Plugins/Unlisted Plugins` ->
+        - `Plugins` ->
+        - `Plugins/Archived Plugins`
+- Can we decide on how to represent each of the stages in the **content** on the hub?
+    - Example content:
+        - This plugin is **not yet published** in the community catalogue (???)->
+        - This plugin is available in the **community catalogue** (???)->
+        - This plugin is **archived** and likely no longer supported.
+- Once we know that, we can script something that at least initially detects inconsistencies - and maybe later actually makes edits (to update structure and/or content)
+
 ## Plugins
 
 ### Life-cycle of a plugin
