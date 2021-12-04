@@ -60,7 +60,7 @@ Note: there is no need to commit these as separate steps or separate PRs: they a
 
 ### Commit 3: Update the MOC files
 
-By follow [[Updating MOC files]].
+By following [[Updating MOC files]].
 
 ### Create a single Pull Request, with all the changes
 
