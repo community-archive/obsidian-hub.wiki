@@ -28,11 +28,11 @@ Evolution of a plugin...
 
 - **Unlisted**
     - Does have a release in GitHub, so could be installed via BRAT
-    - Not yet in community plugins
+    - ~~Not yet in community plugins~~ Not submitted to the community plugins (and it might **never** be submitted).
 
 - **Beta**
     - Not yet in community plugins - but being tested
-    - This is a difficult one - it requires manual tracking/intervention to know when a plugin enters this state
+    - This is a difficult one - it requires manual tracking/intervention to know when a plugin enters this state. It might or not have a PR open to `obsidian-releases`
     - If we keep it as a lifecycle stage, suggest it's up to the plugin author to move it here
 - **Published**
     - Is currently in community plugins file
@@ -83,4 +83,5 @@ I think the comments above apply equally well for themes.
 There are many... Here are a few.
 
 - Plugin gets published in obsidian-releases - no one notices to check whether to remove it from 'Unlisted plugins'
+    - Unlisted plugins should only contain plugins that will **NOT** be included in the `obsidian-releases` repo
 - And many others
