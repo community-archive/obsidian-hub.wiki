@@ -1,5 +1,3 @@
-# Content: Lists
-
 ## Sorting of lists, to aid readability
 
 ### The Problem

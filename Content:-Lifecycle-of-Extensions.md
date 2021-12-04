@@ -1,6 +1,6 @@
-# Obsidian Hub Extensions Life-cycle
+## Purpose
 
-Purpose: Try to capture the stages that community extensions (Plugins and Themes) go though
+Try to capture the stages that community extensions (Plugins and Themes) go though.
 
 ## Questions on the following...
 
