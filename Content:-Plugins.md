@@ -1,1 +1,36 @@
-Content: Plugins
+# Content: Plugins
+
+
+
+Apply the conventions proposed in [[Content: People]] to this file.
+
+
+
+Replace these comments with new convention
+
+```markdown
+%% ----- Badges ----- %%
+...
+%% ----- Badges ----- %%
+
+%% ----- Do not edit this section ----- %%
+...
+%% ----- Do not edit anything above this line ----- %% 
+```
+
+
+
+Change this:
+
+```markdown
+%% ![[claremacrae#Sponsor this author]] %%
+```
+
+To this:
+
+```markdown
+<!-- ![[claremacrae#Sponsor this author]] -->
+```
+
+
+
