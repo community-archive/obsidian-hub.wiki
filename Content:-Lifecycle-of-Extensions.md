@@ -15,7 +15,9 @@ Purpose: Try to capture the stages that community extensions (Plugins and Themes
         - This plugin is **not yet published** in the community catalogue (???)->
         - This plugin is available in the **community catalogue** (???)->
         - This plugin is **archived** and likely no longer supported.
-- Once we know that, we can script something that at least initially detects inconsistencies - and maybe later actually makes edits (to update structure and/or content)
+- Once we know that, we can script something that at least initially detects and reports inconsistencies - and maybe later actually makes edits (to update structure and/or content)
+    - And run that via GitHub Actions
+
 
 ## Plugins
 
