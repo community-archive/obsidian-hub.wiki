@@ -1,5 +1,13 @@
 ## Sorting of lists, to aid readability
 
+### Decisions and conclusions
+
+- Sort on Alias, not Plugin ID
+- Avoid comment markers
+- Find sections based on headers - and maybe location files and folders
+- This is doable by GitHub action
+- Update scripts that generate lists, to sort in the first place - e.g. Uncategorised plugins
+
 ### The Problem
 
 For example, I find it hard to glance at the category pages and see what I'm after.
