@@ -113,6 +113,8 @@ To this:
 
 ### Create-and-include separate files for machine-generated content
 
+**Decision**: Get the same benefit by replacing chunks of code inside the single files, such as is done for MOCs and Uncategorized Plugins.
+
 Make the Python script that creates Author pages put the generated text in to little files for inclusion in the main file.
 
 For example, we would end up with something like this:
